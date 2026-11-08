@@ -1,4 +1,4 @@
-const DATA_VERSION = 10;
+const DATA_VERSION = 11;
  
 function busesDefault(){
     return [
@@ -12,40 +12,30 @@ function conId(prefijo, arr){
     return arr.map((p,i)=>({...p, id:`${prefijo}-${i+1}`}));
 }
 const datosBase = {
-'Sábado 24 de Octubre - Matrimonio Forzado 18:30':{
+'Domingo 8 de Noviembre - Las Mil y Una Noches 18:00':{
 buses:busesDefault(),
-pasajeros: conId('matrimonio24', [
-{name:'Navil Castro',tel:'+59167723475',lug:2,ok:false,bus:null},
-{name:'Bella Millan',tel:'+59175825241',lug:4,ok:false,bus:null},
-{name:'Jose Federico Escobar Klose',tel:'+59179785060',lug:2,ok:false,bus:null},
-{name:'Ana Vanessa Gaspar Casablanca',tel:'+59172509891',lug:2,ok:false,bus:null},
-{name:'Víctor Rico',tel:'+59178953200',lug:2,ok:false,bus:null},
-{name:'Amiel Zeballos',tel:'+59177676703',lug:2,ok:false,bus:null},
-{name:'Valentina Ricalde Reyes',tel:'+59160840020',lug:2,ok:false,bus:null},
-{name:'Aldair Silva Perez',tel:'+59170446240',lug:2,ok:false,bus:null},
-{name:'Edward Andrade',tel:'+59175660823',lug:2,ok:false,bus:null},
-{name:'Angela Campos',tel:'+59178011841',lug:2,ok:false,bus:null},
-{name:'Verónica Porcel',tel:'+59178489561',lug:2,ok:false,bus:null},
-{name:'jose luis millan',tel:'+59162502262',lug:1,ok:false,bus:null},
-{name:'Anderson Medina Terán',tel:'+59160869809',lug:2,ok:false,bus:null},
-{name:'Maria Fernanda Gallardo chavez',tel:'+59171868293',lug:2,ok:false,bus:null},
-{name:'Gabriel Luizaga',tel:'+59169094178',lug:2,ok:false,bus:null},
-{name:'Guisela Rivero Rojas',tel:'+59160891742',lug:2,ok:false,bus:null},
-{name:'Gabriel Luizaga',tel:'+59169094178',lug:1,ok:false,bus:null},
-{name:'Mario Cuéllar',tel:'+59179909898',lug:2,ok:false,bus:null},
-{name:'Marco Nina',tel:'+14379814277',lug:2,ok:false,bus:null},
-{name:'Misael Guayao Bazán',tel:'+59169779406',lug:1,ok:false,bus:null},
-{name:'Fabiana Justiniano Banzer',tel:'+59168825595',lug:2,ok:false,bus:null},
-{name:'Jorge Mondaca',tel:'+59170615154',lug:2,ok:false,bus:null},
-{name:'Ignacio Fernholz',tel:'+59162380206',lug:2,ok:false,bus:null},
-{name:'Lineth Villanueva Guerra',tel:'+59173982989',lug:3,ok:false,bus:null}
-])
-},
-'Domingo 25 de Octubre - Matrimonio Forzado 18:30':{
-buses:busesDefault(),
-pasajeros: conId('matrimonio25', [
-{name:'Camila Payo Mendoza',tel:'+59169096601',lug:2,ok:false,bus:null},
-{name:'Henry Flores',tel:'+59178478891',lug:2,ok:false,bus:null}
+pasajeros: conId('milnoches08', [
+{name:'Daniel Quisbert',tel:'+59165531431',lug:2,ok:false,bus:null},
+{name:'Sonia Aramayo Nuñez',tel:'+59177828808',lug:2,ok:false,bus:null},
+{name:'Oliver Castro',tel:'+59175536720',lug:2,ok:false,bus:null},
+{name:'Abel Bellido',tel:'+59162051962',lug:4,ok:false,bus:null},
+{name:'Ever Caballero',tel:'+59167747637',lug:2,ok:false,bus:null},
+{name:'Alan Daniel Carrasco Vilela',tel:'+59171320159',lug:4,ok:false,bus:null},
+{name:'Alexander Suárez Llanos',tel:'+59177883106',lug:1,ok:false,bus:null},
+{name:'Katherine Vaca',tel:'+59172181331',lug:2,ok:false,bus:null},
+{name:'Jean Anderson Garcia Paucar',tel:'+51947496475',lug:2,ok:false,bus:null},
+{name:'Erick Valdez',tel:'+59177814927',lug:3,ok:false,bus:null},
+{name:'Irene Barbery',tel:'+59170086310',lug:1,ok:false,bus:null},
+{name:'David Canido Menacho',tel:'+59176855084',lug:2,ok:false,bus:null},
+{name:'Joel Samir Leon Chilo',tel:'+59177384703',lug:2,ok:false,bus:null},
+{name:'Alejandro Paredes',tel:'+59177494641',lug:2,ok:false,bus:null},
+{name:'Claudia Patricia Salas Oporto',tel:'+59169009308',lug:2,ok:false,bus:null},
+{name:'Claudia Patricia Salas Oporto',tel:'+59169009308',lug:1,ok:false,bus:null},
+{name:'Maite Suarez',tel:'+59177302191',lug:3,ok:false,bus:null},
+{name:'Rubén Vergara',tel:'+59163641598',lug:2,ok:false,bus:null},
+{name:'Juan Avila',tel:'+59174959941',lug:2,ok:false,bus:null},
+{name:'Daniel Fernando Fernandez Sonaglia',tel:'+59165048022',lug:2,ok:false,bus:null},
+{name:'David Laura Espinoza',tel:'+59172951858',lug:2,ok:false,bus:null}
 ])
 },
 };
