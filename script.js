@@ -1,4 +1,4 @@
-const DATA_VERSION = 11;
+const DATA_VERSION = 12;
  
 function busesDefault(){
     return [
@@ -12,30 +12,23 @@ function conId(prefijo, arr){
     return arr.map((p,i)=>({...p, id:`${prefijo}-${i+1}`}));
 }
 const datosBase = {
-'Domingo 8 de Noviembre - Las Mil y Una Noches 18:00':{
+'Sábado 21 de Noviembre - Yoga Experience 18:00':{
 buses:busesDefault(),
-pasajeros: conId('milnoches08', [
-{name:'Daniel Quisbert',tel:'+59165531431',lug:2,ok:false,bus:null},
-{name:'Sonia Aramayo Nuñez',tel:'+59177828808',lug:2,ok:false,bus:null},
-{name:'Oliver Castro',tel:'+59175536720',lug:2,ok:false,bus:null},
-{name:'Abel Bellido',tel:'+59162051962',lug:4,ok:false,bus:null},
-{name:'Ever Caballero',tel:'+59167747637',lug:2,ok:false,bus:null},
-{name:'Alan Daniel Carrasco Vilela',tel:'+59171320159',lug:4,ok:false,bus:null},
-{name:'Alexander Suárez Llanos',tel:'+59177883106',lug:1,ok:false,bus:null},
-{name:'Katherine Vaca',tel:'+59172181331',lug:2,ok:false,bus:null},
-{name:'Jean Anderson Garcia Paucar',tel:'+51947496475',lug:2,ok:false,bus:null},
-{name:'Erick Valdez',tel:'+59177814927',lug:3,ok:false,bus:null},
-{name:'Irene Barbery',tel:'+59170086310',lug:1,ok:false,bus:null},
-{name:'David Canido Menacho',tel:'+59176855084',lug:2,ok:false,bus:null},
-{name:'Joel Samir Leon Chilo',tel:'+59177384703',lug:2,ok:false,bus:null},
-{name:'Alejandro Paredes',tel:'+59177494641',lug:2,ok:false,bus:null},
-{name:'Claudia Patricia Salas Oporto',tel:'+59169009308',lug:2,ok:false,bus:null},
-{name:'Claudia Patricia Salas Oporto',tel:'+59169009308',lug:1,ok:false,bus:null},
-{name:'Maite Suarez',tel:'+59177302191',lug:3,ok:false,bus:null},
-{name:'Rubén Vergara',tel:'+59163641598',lug:2,ok:false,bus:null},
-{name:'Juan Avila',tel:'+59174959941',lug:2,ok:false,bus:null},
-{name:'Daniel Fernando Fernandez Sonaglia',tel:'+59165048022',lug:2,ok:false,bus:null},
-{name:'David Laura Espinoza',tel:'+59172951858',lug:2,ok:false,bus:null}
+pasajeros: conId('yoga21', [
+{name:'Yessica Mamani Choque',tel:'+59173620114',lug:1,ok:false,bus:null},
+{name:'Alicia Earnshaw',tel:'+59177333690',lug:1,ok:false,bus:null},
+{name:'Susana Muñoz',tel:'+59176859746',lug:1,ok:false,bus:null},
+{name:'Elena Figueroa',tel:'+59178598602',lug:1,ok:false,bus:null},
+{name:'Lorena Viscarra',tel:'+59173162484',lug:2,ok:false,bus:null},
+{name:'Fabiana Soliz valverde',tel:'+59160891513',lug:1,ok:false,bus:null},
+{name:'nicole chaves',tel:'+59177913439',lug:1,ok:false,bus:null},
+{name:'Sofía Moscon',tel:'+59178109822',lug:1,ok:false,bus:null},
+{name:'Gabriela Saravia ochoa',tel:'+59178172517',lug:1,ok:false,bus:null},
+{name:'Leonardo Rodríguez Téllez',tel:'+59175472499',lug:5,ok:false,bus:null},
+{name:'María José Aliaga',tel:'+59176047215',lug:2,ok:false,bus:null},
+{name:'Cynthia Helguero Cárdenas',tel:'+59170300440',lug:1,ok:false,bus:null},
+{name:'Libertad Von Venus',tel:'+59177358260',lug:1,ok:false,bus:null},
+{name:'Jessica Zaballa',tel:'+59177545851',lug:1,ok:false,bus:null}
 ])
 },
 };
