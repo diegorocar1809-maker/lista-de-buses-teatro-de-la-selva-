@@ -1,4 +1,4 @@
-const DATA_VERSION = 12;
+const DATA_VERSION = 13;
  
 function busesDefault(){
     return [
@@ -12,23 +12,28 @@ function conId(prefijo, arr){
     return arr.map((p,i)=>({...p, id:`${prefijo}-${i+1}`}));
 }
 const datosBase = {
-'Sábado 21 de Noviembre - Yoga Experience 18:00':{
+'Sábado 28 de Noviembre - Sinfónica Juvenil Peter & the Wolf 18:30':{
 buses:busesDefault(),
-pasajeros: conId('yoga21', [
-{name:'Yessica Mamani Choque',tel:'+59173620114',lug:1,ok:false,bus:null},
-{name:'Alicia Earnshaw',tel:'+59177333690',lug:1,ok:false,bus:null},
-{name:'Susana Muñoz',tel:'+59176859746',lug:1,ok:false,bus:null},
-{name:'Elena Figueroa',tel:'+59178598602',lug:1,ok:false,bus:null},
-{name:'Lorena Viscarra',tel:'+59173162484',lug:2,ok:false,bus:null},
-{name:'Fabiana Soliz valverde',tel:'+59160891513',lug:1,ok:false,bus:null},
-{name:'nicole chaves',tel:'+59177913439',lug:1,ok:false,bus:null},
-{name:'Sofía Moscon',tel:'+59178109822',lug:1,ok:false,bus:null},
-{name:'Gabriela Saravia ochoa',tel:'+59178172517',lug:1,ok:false,bus:null},
-{name:'Leonardo Rodríguez Téllez',tel:'+59175472499',lug:5,ok:false,bus:null},
-{name:'María José Aliaga',tel:'+59176047215',lug:2,ok:false,bus:null},
-{name:'Cynthia Helguero Cárdenas',tel:'+59170300440',lug:1,ok:false,bus:null},
-{name:'Libertad Von Venus',tel:'+59177358260',lug:1,ok:false,bus:null},
-{name:'Jessica Zaballa',tel:'+59177545851',lug:1,ok:false,bus:null}
+pasajeros: conId('peter28', [
+{name:'Beatriz Penarrieta',tel:'+59167735372',lug:2,ok:false,bus:null},
+{name:'Eva Bravo',tel:'+59161339997',lug:1,ok:false,bus:null},
+{name:'Daysi Cordero',tel:'+59177242607',lug:1,ok:false,bus:null},
+{name:'Alex Alor Solis Vasquez',tel:'+59178187839',lug:2,ok:false,bus:null},
+{name:'Abigail Arancibia Estévez',tel:'+59169170670',lug:3,ok:false,bus:null},
+{name:'Juanita Vanessa Laguna Justiniano',tel:'+59165909353',lug:3,ok:false,bus:null},
+{name:'Lucia Flores',tel:'+59178477621',lug:2,ok:false,bus:null},
+{name:'Maria Campero',tel:'+59170925312',lug:4,ok:false,bus:null}
+])
+},
+'Domingo 29 de Noviembre - Sinfónica Juvenil Peter & the Wolf 18:30':{
+buses:busesDefault(),
+pasajeros: conId('peter29', [
+{name:'Ximena Bejarano',tel:'+59177218301',lug:4,ok:false,bus:null},
+{name:'Marco Serrate',tel:'+59170090132',lug:4,ok:false,bus:null},
+{name:'Pither Zurita',tel:'+59170898432',lug:5,ok:false,bus:null},
+{name:'Jose Antonio De la cruz Davalos',tel:'+59168766838',lug:4,ok:false,bus:null},
+{name:'Georgina Rosas',tel:'+59169122382',lug:4,ok:false,bus:null},
+{name:'Liliana Menacho',tel:'+59177829733',lug:4,ok:false,bus:null}
 ])
 },
 };
