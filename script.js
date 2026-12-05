@@ -1,4 +1,4 @@
-const DATA_VERSION = 13;
+const DATA_VERSION = 14;
  
 function busesDefault(){
     return [
@@ -12,28 +12,66 @@ function conId(prefijo, arr){
     return arr.map((p,i)=>({...p, id:`${prefijo}-${i+1}`}));
 }
 const datosBase = {
-'Sábado 28 de Noviembre - Sinfónica Juvenil Peter & the Wolf 18:30':{
+'Sábado 5 de Diciembre - Las Mil y Una Noches 18:00':{
 buses:busesDefault(),
-pasajeros: conId('peter28', [
-{name:'Beatriz Penarrieta',tel:'+59167735372',lug:2,ok:false,bus:null},
-{name:'Eva Bravo',tel:'+59161339997',lug:1,ok:false,bus:null},
-{name:'Daysi Cordero',tel:'+59177242607',lug:1,ok:false,bus:null},
-{name:'Alex Alor Solis Vasquez',tel:'+59178187839',lug:2,ok:false,bus:null},
-{name:'Abigail Arancibia Estévez',tel:'+59169170670',lug:3,ok:false,bus:null},
-{name:'Juanita Vanessa Laguna Justiniano',tel:'+59165909353',lug:3,ok:false,bus:null},
-{name:'Lucia Flores',tel:'+59178477621',lug:2,ok:false,bus:null},
-{name:'Maria Campero',tel:'+59170925312',lug:4,ok:false,bus:null}
-])
+pasajeros: conId('noches5', [
+{name:'Abel Mamani',tel:'+59160955123',lug:3,ok:false,bus:null},
+{name:'Mey Lima chore',tel:'+59179819189',lug:2,ok:false,bus:null},
+{name:'Bruno Pantoja',tel:'+59163435491',lug:1,ok:false,bus:null},
+{name:'ARIEL MENDEZ BROCHE',tel:'+59171023656',lug:2,ok:false,bus:null},
+{name:'Sofia Camila Rodriguez Pozo',tel:'+59167580659',lug:4,ok:false,bus:null},
+{name:'Saray Marcela Mollo Arteaga',tel:'+59165898269',lug:2,ok:false,bus:null},
+{name:'Jose Gallardo',tel:'+59160122755',lug:1,ok:false,bus:null},
+{name:'Walter David Mendoza Weber',tel:'+59178109309',lug:2,ok:false,bus:null},
+{name:'RUBEN LUIS SUAREZ',tel:'+59177886663',lug:2,ok:false,bus:null},
+{name:'Edison Mendoza',tel:'+59165937905',lug:2,ok:false,bus:null},
+{name:'Isaac Ali',tel:'+59174646252',lug:2,ok:false,bus:null},
+{name:'Paola Flores',tel:'+59167158761',lug:1,ok:false,bus:null},
+{name:'Serly Sanchez',tel:'+59177162469',lug:1,ok:false,bus:null},
+{name:'Vadim Harold Arevalo Mejia',tel:'+59170945251',lug:1,ok:false,bus:null},
+{name:'Carmen Sonia Lorent',tel:'+59175637330',lug:1,ok:false,bus:null},
+{name:'Franz Chiri',tel:'+59165884038',lug:2,ok:false,bus:null},
+{name:'Luis Rios',tel:'+59173142941',lug:2,ok:false,bus:null}
+]).concat(conId('reprog8nov', [
+{name:'Sonia Aramayo Nuñez',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Juan Avila',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Irene Barbery',tel:'',lug:1,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Abel Bellido',tel:'',lug:4,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Ever Caballero',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'David Canido Menacho',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Alan Daniel Carrasco Vilela',tel:'',lug:4,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Oliver Castro',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Daniel Fernando Fernandez Sonaglia',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Jean Anderson Garcia Paucar',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'David Laura Espinoza',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Joel Samir Leon Chilo',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Alejandro Paredes',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Daniel Quisbert',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Claudia Patricia Salas Oporto',tel:'',lug:3,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima) · 2 reservas'},
+{name:'Maite Suarez',tel:'',lug:3,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Alexander Suárez Llanos',tel:'',lug:1,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Katherine Vaca',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Erick Valdez',tel:'',lug:3,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'},
+{name:'Rubén Vergara',tel:'',lug:2,ok:false,bus:null,nota:'Reprogramado del 8 nov (clima)'}
+]))
 },
-'Domingo 29 de Noviembre - Sinfónica Juvenil Peter & the Wolf 18:30':{
+'Domingo 6 de Diciembre - Las Mil y Una Noches 18:00':{
 buses:busesDefault(),
-pasajeros: conId('peter29', [
-{name:'Ximena Bejarano',tel:'+59177218301',lug:4,ok:false,bus:null},
-{name:'Marco Serrate',tel:'+59170090132',lug:4,ok:false,bus:null},
-{name:'Pither Zurita',tel:'+59170898432',lug:5,ok:false,bus:null},
-{name:'Jose Antonio De la cruz Davalos',tel:'+59168766838',lug:4,ok:false,bus:null},
-{name:'Georgina Rosas',tel:'+59169122382',lug:4,ok:false,bus:null},
-{name:'Liliana Menacho',tel:'+59177829733',lug:4,ok:false,bus:null}
+pasajeros: conId('noches6', [
+{name:'Jose Maria Justiniano',tel:'+59167789119',lug:2,ok:false,bus:null},
+{name:'Cecilia Leon',tel:'+59175024467',lug:2,ok:false,bus:null},
+{name:'Claudia Elizabeth Mamani rondón',tel:'+59175578048',lug:2,ok:false,bus:null},
+{name:'Najhely Mamani',tel:'+59169107834',lug:2,ok:false,bus:null},
+{name:'Jesus Eduardo Valdivia Leaños',tel:'+59160814498',lug:2,ok:false,bus:null},
+{name:'Noe Guzmán Olivera',tel:'+59164785339',lug:2,ok:false,bus:null},
+{name:'RICCI DAVALOS',tel:'+59160935347',lug:2,ok:false,bus:null},
+{name:'Claudia Elizabeth Mamani rondon',tel:'+59175578048',lug:1,ok:false,bus:null},
+{name:'JOSE DAVID LASCANO ESTRADA',tel:'+59169134847',lug:2,ok:false,bus:null},
+{name:'Karla Paola Parada Agreda',tel:'+59163321773',lug:2,ok:false,bus:null},
+{name:'Camila Zerda',tel:'+59167877534',lug:3,ok:false,bus:null},
+{name:'marco chavez',tel:'+59170128807',lug:1,ok:false,bus:null},
+{name:'Carmen Sonia Lorent',tel:'+59175637330',lug:2,ok:false,bus:null},
+{name:'Grace Sempertegui',tel:'+59176668422',lug:7,ok:false,bus:null}
 ])
 },
 };
@@ -169,19 +207,28 @@ function draw(){
     <div class="bus-nombre">Sin bus</div>
     <div class="bus-ocupacion">${sinBusCant} pers.</div>
 </div>`;
+    let notaPers = pasajeros.filter(p=>p.nota);
+    if(notaPers.length){
+        bh+=`
+<div class="bus-chip reprog-chip ${filtroBus==='reprog'?'activo':''}" onclick="filtrarPorBus('reprog')">
+    <div class="bus-nombre">Reprog.</div>
+    <div class="bus-ocupacion">${notaPers.length} pers. · ${notaPers.reduce((s,p)=>s+p.lug,0)} lug.</div>
+</div>`;
+    }
     busesEl.innerHTML=bh;
  
     if(filtroBus===null){
         filtroInfoEl.classList.add('oculto');
         filtroInfoEl.innerHTML='';
     }else{
-        let etiqueta = filtroBus==='sinbus' ? 'Sin bus asignado' : buses[filtroBus].nombre;
+        let etiqueta = filtroBus==='sinbus' ? 'Sin bus asignado' : filtroBus==='reprog' ? 'Reprogramados del 8 nov' : buses[filtroBus].nombre;
         filtroInfoEl.classList.remove('oculto');
         filtroInfoEl.innerHTML=`<span>Mostrando: ${etiqueta}</span><button onclick="filtrarPorBus(null)">✕ Quitar filtro</button>`;
     }
  
     let visibles = arr.filter(p=>p.name.toLowerCase().includes(buscar.value.toLowerCase()));
     if(filtroBus==='sinbus') visibles = visibles.filter(p=>p.bus===null || p.bus===undefined);
+    else if(filtroBus==='reprog') visibles = visibles.filter(p=>p.nota);
     else if(filtroBus!==null) visibles = visibles.filter(p=>p.bus===filtroBus);
  
     if(visibles.length===0){
@@ -200,6 +247,7 @@ function draw(){
     <div class="header-card">
         <div class="nombre">
             ${p.name}
+            ${p.nota ? `<span class="nota-badge">${p.nota}</span>` : ''}
         </div>
         <div class="card-actions">
             <button class="borrar" onclick="eliminarPasajero(${idx})" title="Eliminar pasajero">${ICONS.trash}</button>

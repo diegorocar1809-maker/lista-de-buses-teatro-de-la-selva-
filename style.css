@@ -333,3 +333,21 @@ input::placeholder{color:var(--text-tertiary)}
 .btn-primario:hover{background:var(--accent-dark)}
 .btn-secundario{background:var(--bg-elevated-2);color:var(--text-primary)}
 .btn-primario:active,.btn-secundario:active{transform:scale(.96)}
+
+/* Seña para pasajeros reprogramados */
+.nota-badge{
+    display:inline-block;
+    margin-top:4px;
+    padding:3px 8px;
+    border-radius:999px;
+    background:rgba(255,159,10,.16);
+    color:#ff9f0a;
+    border:1px solid rgba(255,159,10,.35);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:.2px;
+    line-height:1.3;
+}
+.nombre .nota-badge{display:table}
+.reprog-chip{border-color:rgba(255,159,10,.35)}
+.reprog-chip .bus-nombre{color:#ff9f0a}
